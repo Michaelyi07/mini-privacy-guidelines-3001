@@ -1,0 +1,35 @@
+{
+  "note": "S3-MINI（会员小程序 v1）隐私相关接口桩。本单依赖 S3-MINI 未联调，先以桩声明小程序实际调用的隐私接口清单；集成时以小程序代码实际调用替换本清单（对接点见 README），并重跑 tools/validate.py 保证集合等式不破。",
+  "interfaces": [
+    {
+      "interface": "button open-type=\"getPhoneNumber\"",
+      "kind": "component",
+      "collects": "手机号",
+      "required": true
+    },
+    {
+      "interface": "input type=\"nickname\"",
+      "kind": "component",
+      "collects": "微信昵称与头像",
+      "required": false
+    },
+    {
+      "interface": "button open-type=\"chooseAvatar\"",
+      "kind": "component",
+      "collects": "微信昵称与头像",
+      "required": false
+    },
+    {
+      "interface": "wx.getFuzzyLocation",
+      "kind": "api",
+      "collects": "位置",
+      "required": false
+    },
+    {
+      "interface": "wx.chooseMedia",
+      "kind": "api",
+      "collects": "相册与相机",
+      "required": false
+    }
+  ]
+}

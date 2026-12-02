@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+evidence/precheck_result_*.json
+*.log
+# 内部留痕文件不入公开仓库
+delivery_brief.md
+evidence/
